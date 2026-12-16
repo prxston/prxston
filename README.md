@@ -1,16 +1,23 @@
-## Hi there 👋
+ai coder (claude), gaming, the story maker and talker for stories on internet.
 
-<!--
-**prxston/prxston** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### focus & tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**ai coder**
+**lua**
+**luau**
+**gaming**
+**storyteller**
+
+---
+
+### games
+
+**Mario Kart's**
+**Roblox**
+**Paper Mario: The Thousand-Year Door**
+
+---
+
+and thats it, bye 🫥
